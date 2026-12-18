@@ -200,7 +200,7 @@ Table creation order matters because of foreign keys. Data files must be loaded 
 
 ## SQL Concepts Demonstrated
 
-`CREATE TABLE` · `INSERT` · `SELECT` · `WHERE` · `INNER JOIN` · `LEFT JOIN` · `GROUP BY` · `ORDER BY` · `HAVING`-free aggregation · `SUM()` · `COUNT()` · `AVG()` · `ROUND()` · `CASE` · `IN` · `DISTINCT` · `FETCH FIRST ... ROWS ONLY` · Primary Keys · Foreign Keys · Unique Constraints · Check Constraints · Default Values · Identity Columns · `COMMIT`
+`CREATE TABLE` · `INSERT` · `SELECT` · `WHERE` · `INNER JOIN` · `LEFT JOIN` · `GROUP BY` · `ORDER BY` · Aggregation (`SUM`, `COUNT`, `AVG`, `ROUND`) · `CASE` · `IN` · `DISTINCT` · `FETCH FIRST ... ROWS ONLY` · Primary Keys · Foreign Keys · Unique Constraints · Check Constraints · Default Values · Identity Columns · `COMMIT`
 
 ---
 
